@@ -14,7 +14,7 @@
 
 | Morning Prep (Glassmorphism) | The Stoic Dashboard | Evening Audit |
 |:---:|:---:|:---:|
-| *(Place screenshot here)* | *(Place screenshot here)* | *(Place screenshot here)* |
+| *screenshot* | *screenshot* | *screenshot* |
 
 ---
 
@@ -55,6 +55,3 @@ Utilizing **Serverpod's Future Calls**, the system schedules check-ins based on 
 * [Flutter SDK](https://docs.flutter.dev/get-started/install)
 * [Serverpod CLI](https://docs.serverpod.dev/) (`dart pub global activate serverpod_cli`)
 
-### 1. Clone the Repository
-```bash
-git clone
