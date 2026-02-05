@@ -1,0 +1,43 @@
+tryna_ai/
+├── tryna_server/                  # 🧠 The Brain (Backend)
+│   ├── lib/
+│   │   ├── src/
+│   │   │   ├── endpoints/         # API Entry points
+│   │   │   │   ├── stoic_endpoint.dart  # Handles user interaction
+│   │   │   │   └── journal_endpoint.dart
+│   │   │   ├── models/            # Database Schema (YAML)
+│   │   │   │   ├── stoic_action.yaml    # The "Action" entity
+│   │   │   │   ├── reflection.yaml      # The "Journal" entity
+│   │   │   │   └── user_profile.yaml    # Extended user data
+│   │   │   ├── services/          # Business Logic
+│   │   │   │   ├── gemini_service.dart  # AI & Prompt Engineering
+│   │   │   │   ├── rag_engine.dart      # Vector search for Stoic texts
+│   │   │   │   └── scheduler.dart       # Serverpod Future Calls logic
+│   │   │   └── generated/         # Serverpod auto-generated code
+│   ├── config/
+│   │   ├── production.yaml        # Deployment config
+│   │   └── development.yaml       # Local config
+│   └── pubspec.yaml
+│
+├── tryna_client/                  # 🔌 The Bridge (Auto-generated)
+│   └── (Do not edit manually - Serverpod handles this)
+│
+├── tryna_flutter/                 # 📱 The Face (Frontend)
+│   ├── assets/
+│   │   ├── images/                # Backgrounds for Glassmorphism
+│   │   └── fonts/                 # Serif fonts (e.g., Merriweather)
+│   ├── lib/
+│   │   ├── core/
+│   │   │   ├── theme/
+│   │   │   │   ├── app_theme.dart       # Dark mode settings
+│   │   │   │   └── glass_styles.dart    # Reusable glass decorations
+│   │   │   ├── utils/
+│   │   │   │   └── serverpod_client.dart# Singleton instance
+│   │   ├── features/
+│   │   │   ├── morning_prep/      # "Premeditatio Malorum" screen
+│   │   │   ├── dashboard/         # The main "Inner Citadel" view
+│   │   │   └── evening_audit/     # "Amor Fati" review screen
+│   │   └── main.dart
+│   └── pubspec.yaml
+│
+└── README.md                      # The file below
